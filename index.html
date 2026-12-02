@@ -604,7 +604,7 @@
     <!-- Footer -->
     <footer class="footer">
       <p>Independent Status Architecture hosted on GitHub Pages · Part of the <a
-          href="https://digiwebscape.com/platform">DigiWebscape™ platform</a>.</p>
+          href="https://digiwebscape.com/platform">DigiWebscape™ platform</a> · <a href="/status.json">JSON Telemetry Feed</a>.</p>
       <p style="margin-top: 6px;">Copyright © 2026 DigiWebscape. All rights reserved.</p>
     </footer>
   </div>
@@ -725,7 +725,7 @@
       // Initial fast paint from status.json snapshot
       async function loadCachedStatus() {
         try {
-          const res = await fetch(LOCAL_STATUS_JSON);
+          const res = await fetch(LOCAL_STATUS_JSON, { cache: 'no-cache' });
           if (!res.ok) return;
           cachedData = await res.json();
           if (cachedData.services) {
