@@ -1,7 +1,7 @@
 {
   "system_status": "operational",
   "system_status_label": "All Systems Fully Operational",
-  "last_updated_utc": "2026-12-04T17:20:31.287Z",
+  "last_updated_utc": "2026-12-05T00:06:04.045Z",
   "overall_uptime_30d": "100.00%",
   "services": [
     {
@@ -11,13 +11,8 @@
       "status": "operational",
       "status_label": "Operational",
       "uptime_30d": "100.00%",
-      "latency_ms": 731,
+      "latency_ms": 622,
       "daily_history": [
-        {
-          "date": "2026-11-05",
-          "status": "operational",
-          "uptime_pct": 100
-        },
         {
           "date": "2026-11-06",
           "status": "operational",
@@ -177,6 +172,12 @@
         },
         {
           "date": "2026-12-04",
+          "status": "operational",
+          "uptime_pct": 100,
+          "label": "Continuous Live Probes"
+        },
+        {
+          "date": "2026-12-05",
           "status": "operational",
           "uptime_pct": 100,
           "label": "Continuous Live Probes"
@@ -191,13 +192,8 @@
       "status_label": "Operational",
       "endpoint": "https://api.digiwebscape.com/v1/health",
       "uptime_30d": "100.00%",
-      "latency_ms": 283,
+      "latency_ms": 237,
       "daily_history": [
-        {
-          "date": "2026-11-05",
-          "status": "operational",
-          "uptime_pct": 100
-        },
         {
           "date": "2026-11-06",
           "status": "operational",
@@ -357,6 +353,12 @@
         },
         {
           "date": "2026-12-04",
+          "status": "operational",
+          "uptime_pct": 100,
+          "label": "Continuous Live Probes"
+        },
+        {
+          "date": "2026-12-05",
           "status": "operational",
           "uptime_pct": 100,
           "label": "Continuous Live Probes"
@@ -370,13 +372,8 @@
       "status": "operational",
       "status_label": "Operational",
       "uptime_30d": "100.00%",
-      "latency_ms": 731,
+      "latency_ms": 622,
       "daily_history": [
-        {
-          "date": "2026-11-05",
-          "status": "operational",
-          "uptime_pct": 100
-        },
         {
           "date": "2026-11-06",
           "status": "operational",
@@ -536,6 +533,12 @@
         },
         {
           "date": "2026-12-04",
+          "status": "operational",
+          "uptime_pct": 100,
+          "label": "Continuous Live Probes"
+        },
+        {
+          "date": "2026-12-05",
           "status": "operational",
           "uptime_pct": 100,
           "label": "Continuous Live Probes"
@@ -549,13 +552,8 @@
       "status": "operational",
       "status_label": "Operational",
       "uptime_30d": "100.00%",
-      "latency_ms": 731,
+      "latency_ms": 622,
       "daily_history": [
-        {
-          "date": "2026-11-05",
-          "status": "operational",
-          "uptime_pct": 100
-        },
         {
           "date": "2026-11-06",
           "status": "operational",
@@ -715,6 +713,12 @@
         },
         {
           "date": "2026-12-04",
+          "status": "operational",
+          "uptime_pct": 100,
+          "label": "Continuous Live Probes"
+        },
+        {
+          "date": "2026-12-05",
           "status": "operational",
           "uptime_pct": 100,
           "label": "Continuous Live Probes"
@@ -731,11 +735,6 @@
       "latency_ms": null,
       "daily_history": [
         {
-          "date": "2026-11-05",
-          "status": "operational",
-          "uptime_pct": 100
-        },
-        {
           "date": "2026-11-06",
           "status": "operational",
           "uptime_pct": 100
@@ -894,6 +893,12 @@
         },
         {
           "date": "2026-12-04",
+          "status": "operational",
+          "uptime_pct": 100,
+          "label": "Continuous Live Probes"
+        },
+        {
+          "date": "2026-12-05",
           "status": "operational",
           "uptime_pct": 100,
           "label": "Continuous Live Probes"
@@ -910,11 +915,6 @@
       "latency_ms": null,
       "daily_history": [
         {
-          "date": "2026-11-05",
-          "status": "operational",
-          "uptime_pct": 100
-        },
-        {
           "date": "2026-11-06",
           "status": "operational",
           "uptime_pct": 100
@@ -1073,6 +1073,12 @@
         },
         {
           "date": "2026-12-04",
+          "status": "operational",
+          "uptime_pct": 100,
+          "label": "Continuous Live Probes"
+        },
+        {
+          "date": "2026-12-05",
           "status": "operational",
           "uptime_pct": 100,
           "label": "Continuous Live Probes"
@@ -1089,11 +1095,6 @@
       "latency_ms": 216,
       "daily_history": [
         {
-          "date": "2026-11-05",
-          "status": "operational",
-          "uptime_pct": 100
-        },
-        {
           "date": "2026-11-06",
           "status": "operational",
           "uptime_pct": 100
@@ -1252,6 +1253,12 @@
         },
         {
           "date": "2026-12-04",
+          "status": "operational",
+          "uptime_pct": 100,
+          "label": "Continuous Live Probes"
+        },
+        {
+          "date": "2026-12-05",
           "status": "operational",
           "uptime_pct": 100,
           "label": "Continuous Live Probes"
