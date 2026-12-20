@@ -1,7 +1,7 @@
 {
   "system_status": "operational",
   "system_status_label": "All Systems Fully Operational",
-  "last_updated_utc": "2026-12-20T01:57:56.255Z",
+  "last_updated_utc": "2026-12-20T07:54:56.146Z",
   "overall_uptime_30d": "100.00%",
   "services": [
     {
@@ -11,7 +11,7 @@
       "status": "operational",
       "status_label": "Operational",
       "uptime_30d": "100.00%",
-      "latency_ms": 550,
+      "latency_ms": 368,
       "daily_history": [
         {
           "date": "2026-11-21",
@@ -203,7 +203,7 @@
       "status_label": "Operational",
       "endpoint": "https://api.digiwebscape.com/v1/health",
       "uptime_30d": "100.00%",
-      "latency_ms": 199,
+      "latency_ms": 144,
       "daily_history": [
         {
           "date": "2026-11-21",
@@ -394,7 +394,7 @@
       "status": "operational",
       "status_label": "Operational",
       "uptime_30d": "100.00%",
-      "latency_ms": 550,
+      "latency_ms": 368,
       "daily_history": [
         {
           "date": "2026-11-21",
@@ -585,7 +585,7 @@
       "status": "operational",
       "status_label": "Operational",
       "uptime_30d": "100.00%",
-      "latency_ms": 550,
+      "latency_ms": 368,
       "daily_history": [
         {
           "date": "2026-11-21",
@@ -1159,7 +1159,7 @@
       "status": "operational",
       "status_label": "Operational",
       "uptime_30d": "100.00%",
-      "latency_ms": 71,
+      "latency_ms": 184,
       "daily_history": [
         {
           "date": "2026-11-21",
@@ -1342,7 +1342,7 @@
           "label": "Continuous Live Probes"
         }
       ],
-      "last_audited_at": "2026-12-19T02:00:17.194Z"
+      "last_audited_at": "2026-12-20T03:00:22.224Z"
     }
   ],
   "incidents": []
