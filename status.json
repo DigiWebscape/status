@@ -1,7 +1,7 @@
 {
   "system_status": "operational",
   "system_status_label": "All Systems Fully Operational",
-  "last_updated_utc": "2026-12-21T07:19:02.391Z",
+  "last_updated_utc": "2026-12-21T17:06:14.368Z",
   "overall_uptime_30d": "100.00%",
   "services": [
     {
@@ -11,7 +11,7 @@
       "status": "operational",
       "status_label": "Operational",
       "uptime_30d": "100.00%",
-      "latency_ms": 409,
+      "latency_ms": 588,
       "daily_history": [
         {
           "date": "2026-11-22",
@@ -203,7 +203,7 @@
       "status_label": "Operational",
       "endpoint": "https://api.digiwebscape.com/v1/health",
       "uptime_30d": "100.00%",
-      "latency_ms": 183,
+      "latency_ms": 209,
       "daily_history": [
         {
           "date": "2026-11-22",
@@ -394,7 +394,7 @@
       "status": "operational",
       "status_label": "Operational",
       "uptime_30d": "100.00%",
-      "latency_ms": 409,
+      "latency_ms": 588,
       "daily_history": [
         {
           "date": "2026-11-22",
@@ -585,7 +585,7 @@
       "status": "operational",
       "status_label": "Operational",
       "uptime_30d": "100.00%",
-      "latency_ms": 409,
+      "latency_ms": 588,
       "daily_history": [
         {
           "date": "2026-11-22",
